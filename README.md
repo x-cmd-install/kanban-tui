@@ -14,11 +14,11 @@ x install kanban-tui
 
 ## Code insight
 
-Total: **15,517** lines of code across **102** files in the top 5 languages.
+Total: **15,524** lines of code across **102** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 15,171 | 854 | 3,096 | 91 |
+| Python | 15,178 | 854 | 3,096 | 91 |
 | Sql | 173 | 11 | 19 | 3 |
 | Toml | 112 | 9 | 20 | 6 |
 | Yaml | 39 | 0 | 3 | 1 |
@@ -31,8 +31,8 @@ Total: **15,517** lines of code across **102** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.22.0` (2026-11-18)
-- **Last commit**: 2026-11-17
+- **Latest**: `v0.22.1` (2026-11-29)
+- **Last commit**: 2026-11-29
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **15,517** lines of code across **102** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 68 · **Open PRs**: 0 · **Closed issues**: 63 · **Open issues**: 6 · **Commits**: 833
+- **Releases**: 23 · **Merged PRs**: 69 · **Open PRs**: 0 · **Closed issues**: 64 · **Open issues**: 5 · **Commits**: 836
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 0 | 0 | 0 | 1 | 9 |
-| last60d | 2026-09-30 | 1 | 0 | 0 | 0 | 1 | 13 |
-| 90d | 2026-08-31 | 1 | 1 | 0 | 0 | 2 | 16 |
-| last180d | 2026-06-02 | 2 | 2 | 0 | 0 | 2 | 24 |
-| 360d | 2025-12-04 | 19 | 42 | 0 | 32 | 6 | 247 |
-| last720d | 2024-12-09 | 22 | 66 | 0 | 60 | 6 | 616 |
+| 30d | 2026-10-31 | 2 | 1 | 0 | 1 | 0 | 11 |
+| last60d | 2026-10-01 | 2 | 1 | 0 | 1 | 0 | 14 |
+| 90d | 2026-09-01 | 2 | 2 | 0 | 1 | 0 | 18 |
+| last180d | 2026-06-03 | 3 | 3 | 0 | 1 | 1 | 26 |
+| 360d | 2025-12-05 | 20 | 43 | 0 | 33 | 5 | 248 |
+| last720d | 2024-12-10 | 23 | 67 | 0 | 61 | 5 | 619 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for kanban-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:46:13Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:43:43Z._
