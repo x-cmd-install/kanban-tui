@@ -36,22 +36,22 @@ Total: **15,524** lines of code across **102** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 292 · **Forks**: 21 · **Open issues**: 69 · **Contributors**: 8
+- **Stars**: 292 · **Forks**: 21 · **Open issues**: 70 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 69 · **Open PRs**: 0 · **Closed issues**: 64 · **Open issues**: 5 · **Commits**: 836
+- **Releases**: 23 · **Merged PRs**: 69 · **Open PRs**: 0 · **Closed issues**: 64 · **Open issues**: 6 · **Commits**: 836
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 1 | 0 | 1 | 0 | 2 |
-| last60d | 2026-10-14 | 2 | 1 | 0 | 1 | 0 | 13 |
-| 90d | 2026-09-14 | 2 | 2 | 0 | 1 | 0 | 18 |
-| last180d | 2026-06-16 | 3 | 3 | 0 | 1 | 1 | 25 |
-| 360d | 2025-12-18 | 20 | 42 | 0 | 33 | 5 | 247 |
-| last720d | 2024-12-23 | 23 | 66 | 0 | 61 | 5 | 597 |
+| 30d | 2026-11-14 | 2 | 1 | 0 | 1 | 1 | 2 |
+| last60d | 2026-10-15 | 2 | 1 | 0 | 1 | 1 | 13 |
+| 90d | 2026-09-15 | 2 | 2 | 0 | 1 | 1 | 18 |
+| last180d | 2026-06-17 | 3 | 3 | 0 | 1 | 2 | 25 |
+| 360d | 2025-12-19 | 20 | 42 | 0 | 33 | 6 | 247 |
+| last720d | 2024-12-24 | 23 | 66 | 0 | 61 | 6 | 597 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for kanban-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:04:14Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:09:35Z._
