@@ -46,12 +46,12 @@ Total: **15,524** lines of code across **102** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 1 | 0 | 1 | 1 | 2 |
-| last60d | 2026-10-27 | 2 | 1 | 0 | 1 | 1 | 11 |
-| 90d | 2026-09-27 | 2 | 1 | 0 | 1 | 1 | 15 |
-| last180d | 2026-06-29 | 3 | 3 | 0 | 1 | 2 | 24 |
-| 360d | 2025-12-31 | 20 | 42 | 0 | 33 | 6 | 247 |
-| last720d | 2025-01-05 | 23 | 66 | 0 | 61 | 6 | 591 |
+| 30d | 2026-11-27 | 1 | 1 | 0 | 1 | 1 | 0 |
+| last60d | 2026-10-28 | 2 | 1 | 0 | 1 | 1 | 11 |
+| 90d | 2026-09-28 | 2 | 1 | 0 | 1 | 1 | 14 |
+| last180d | 2026-06-30 | 3 | 3 | 0 | 1 | 2 | 24 |
+| 360d | 2026-01-01 | 20 | 42 | 0 | 33 | 6 | 218 |
+| last720d | 2025-01-06 | 23 | 66 | 0 | 61 | 6 | 591 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for kanban-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:14:08Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:00:29Z._
