@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Zaloog/kanban-tui/releases/462356418",
-  "assets_url": "https://api.github.com/repos/Zaloog/kanban-tui/releases/462356418/assets",
-  "upload_url": "https://uploads.github.com/repos/Zaloog/kanban-tui/releases/462356418/assets{?name,label}",
-  "html_url": "https://github.com/Zaloog/kanban-tui/releases/tag/v0.22.1",
-  "id": 462356418,
+  "url": "https://api.github.com/repos/Zaloog/kanban-tui/releases/501467724",
+  "assets_url": "https://api.github.com/repos/Zaloog/kanban-tui/releases/501467724/assets",
+  "upload_url": "https://uploads.github.com/repos/Zaloog/kanban-tui/releases/501467724/assets{?name,label}",
+  "html_url": "https://github.com/Zaloog/kanban-tui/releases/tag/v0.23.0",
+  "id": 501467724,
   "author": {
     "login": "Zaloog",
     "id": 57259263,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOMlxsI84bjv_C",
-  "tag_name": "v0.22.1",
+  "node_id": "RE_kwDOMlxsI84d48pM",
+  "tag_name": "v0.23.0",
   "target_commitish": "main",
-  "name": "v0.22.1",
+  "name": "v0.23.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-29T12:52:59Z",
-  "updated_at": "2026-11-29T13:06:22Z",
-  "published_at": "2026-11-29T13:06:22Z",
+  "created_at": "2026-12-28T20:20:17Z",
+  "updated_at": "2026-12-28T20:59:26Z",
+  "published_at": "2026-12-28T20:59:26Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/Zaloog/kanban-tui/tarball/v0.22.1",
-  "zipball_url": "https://api.github.com/repos/Zaloog/kanban-tui/zipball/v0.22.1",
-  "body": "## What's Changed\n* Fix Calendar column visibility by @Zaloog in https://github.com/Zaloog/kanban-tui/pull/144\n\n\n**Full Changelog**: https://github.com/Zaloog/kanban-tui/compare/v0.22.0...v0.22.1",
+  "tarball_url": "https://api.github.com/repos/Zaloog/kanban-tui/tarball/v0.23.0",
+  "zipball_url": "https://api.github.com/repos/Zaloog/kanban-tui/zipball/v0.23.0",
+  "body": "## What's Changed\n* Added --port option to CLI by @Zaloog in https://github.com/Zaloog/kanban-tui/pull/146\n\n\n**Full Changelog**: https://github.com/Zaloog/kanban-tui/compare/v0.22.1...v0.23.0",
   "mentions_count": 1
 }
